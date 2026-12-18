@@ -34,8 +34,8 @@ ArcadeGame and PuzzleGame, each implementing its own scoring logic.
 ## PROGRAM:
 ```
 Program to implement a conditional statement using Java
-Developed by: JAYANI K
-RegisterNumber: 212224040134
+Developed by: DHARSHINI S
+RegisterNumber: 212223110010
 ```
 ## SOURCE CODE:
 ```
